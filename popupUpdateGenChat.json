@@ -1,13 +1,13 @@
 {
   "buildiosGolive": 1,
-  "buildiosUAT": 17,
-  "buildAndroidUAT": 17,
+  "buildiosUAT": 18,
+  "buildAndroidUAT": 18,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/1VAjNCnrQbaNIL-_5CQfCnzB3KFpQADvT/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1fzkm-r1LZXr57LGou7cpWAPYHMxugZ64/view?usp=sharing",
   "linkAndroidGolive": "https://drive.google.com/file/d/1Yyl6cfh4eAn_UGcoDFbiLkh6ZCHhTBiL/view?usp=sharing",
   "note": "Bản cập nhật mới. Nội dung:\n- Chỉnh sửa fix các issues GenChat"
 }
