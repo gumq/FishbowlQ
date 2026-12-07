@@ -1,13 +1,13 @@
 {
   "buildiosGolive": 1,
   "buildiosUAT": 26,
-  "buildAndroidUAT": 26,
+  "buildAndroidUAT": 27,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/1wDby4tIkqolyDGzC032PLOZQgySuz0r3/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1djzpZqSrT37w34puK_nDVE5m0jNGkO-9/view?usp=sharing",
   "linkAndroidGolive": "https://drive.google.com/file/d/1wDby4tIkqolyDGzC032PLOZQgySuz0r3/view?usp=sharing",
   "note": "Bản cập nhật mới. Nội dung:\n- Chỉnh sửa fix các issues K-App\n"
 }
