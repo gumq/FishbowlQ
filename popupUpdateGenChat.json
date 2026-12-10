@@ -1,7 +1,7 @@
 {
   "buildiosGolive": 1,
   "buildiosUAT": 30,
-  "buildAndroidUAT": 31,
+  "buildAndroidUAT": 321,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
