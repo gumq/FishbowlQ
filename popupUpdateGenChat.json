@@ -1,13 +1,13 @@
 {
   "buildiosGolive": 1,
   "buildiosUAT": 31,
-  "buildAndroidUAT": 31,
+  "buildAndroidUAT": 32,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/17PTaJ8pwy7zJSz0rE18xTlcCr8fYQMde/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1N7vbAm0n9fmR5bbX8XGS4DC5IOcP5LkH/view?usp=sharing",
   "linkAndroidGolive": "https://drive.google.com/file/d/1QOjW72mV3fOtVOTr64vhkidgAZ9LTEg8/view?usp=sharing",
-  "note": "Bản cập nhật mới. Nội dung:\n- Chỉnh sửa fix các issues KT-App\n- Tối ưu gửi ảnh, files\n- Bổ sung cấu trúc catch-up bắn thông báo bù."
+  "note": "Bản cập nhật mới. Nội dung:\n- Vuốt back ở Roomchat cho IOS\n- Bỏ sử dụng Gifphy., files\n- Chỉnh sửa chức năng Emoji,Sticker\n- Thêm đồng bộ danh bạ\n- Thêm xoá avatar\n- Thêm chức năng thẻ liên hệ\n- Thêm chức năng tạo nhóm riêng tư 1 mình"
 }
