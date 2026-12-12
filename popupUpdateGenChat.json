@@ -1,13 +1,13 @@
 {
   "buildiosGolive": 1,
-  "buildiosUAT": 32,
-  "buildAndroidUAT": 32,
+  "buildiosUAT": 34,
+  "buildAndroidUAT": 34,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/1N7vbAm0n9fmR5bbX8XGS4DC5IOcP5LkH/view?usp=sharing",
-  "linkAndroidGolive": "https://drive.google.com/file/d/1QOjW72mV3fOtVOTr64vhkidgAZ9LTEg8/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1yBlPf5iiYlwlz2aISrMJPCRfX5OWiXOb/view?usp=sharing",
+  "linkAndroidGolive": "https://drive.google.com/file/d/1yBlPf5iiYlwlz2aISrMJPCRfX5OWiXOb/view?usp=sharing",
   "note": "Bản cập nhật mới. Nội dung:\n- Vuốt back ở Roomchat cho IOS\n- Bỏ sử dụng Gifphy.\n- Chỉnh sửa chức năng Emoji,Sticker\n- Thêm đồng bộ danh bạ\n- Xoá avatar bản thân\n- Thêm chức năng thẻ liên hệ\n- Thêm chức năng tạo nhóm riêng tư 1 mình"
 }
