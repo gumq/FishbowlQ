@@ -1,13 +1,13 @@
 {
   "buildiosGolive": 1,
   "buildiosUAT": 36,
-  "buildAndroidUAT": 35,
+  "buildAndroidUAT": 37,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/11SB_VMdOdUm9w-ywwPJy3je2_bwMZ2Ks/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1-T_8d_CEKwmBd2nOKovP-OGBY1-GdWvK/view?usp=sharing",
   "linkAndroidGolive": "https://drive.google.com/file/d/11SB_VMdOdUm9w-ywwPJy3je2_bwMZ2Ks/view?usp=sharing",
-  "note": "Bản cập nhật mới. Nội dung:\n- Cập nhật gửi nhận sticker\n- Bổ sung cho xem trước chỉnh ảnh gốc khi thay avatar bản thân và nhóm\n- Bổ sung chức năng trả lời riêng"
+  "note": "Bản cập nhật mới. Nội dung:\n- Cập nhật gửi nhận sticker\n- Bổ sung cho xem trước chỉnh ảnh gốc khi thay avatar bản thân và nhóm\n- Bổ sung chức năng trả lời riêng\n- Chức năng Bình chọn\n- Chức năng xoá hội thoại\n- Chức năng xoá thiết bị"
 }
