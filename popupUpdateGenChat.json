@@ -1,14 +1,14 @@
 {
   "buildiosGolive": 1,
-  "buildiosUAT": 39,
-  "buildAndroidUAT": 38,
+  "buildiosUAT": 40,
+  "buildAndroidUAT": 40,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/1JaEYaAdFZHsdfzZh6b2HwPPqtbQo7-TB/view?usp=sharing",
-  "linkAndroidGolive": "https://drive.google.com/file/d/11SB_VMdOdUm9w-ywwPJy3je2_bwMZ2Ks/view?usp=sharing",
-  "note": "Bản cập nhật mới. Nội dung:\n- Đồng bộ danh bạ fix ios\n- Bổ sung chức năng trả lời riêng\n- Chức năng Bình chọn\n- Chức năng xoá hội thoại\n- Chức năng xoá thiết bị",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1n1AP1vQNvlOO4zLnn4loyucXXUVO5zMU/view?usp=sharing",
+  "linkAndroidGolive": "https://play.google.com/store/apps/details?id=com.genchat",
+  "note": "Bản cập nhật mới. Nội dung:\n- Bổ sung tính năng chuyển tiếp các ứng dụng tin nhắn khác\n- Hiệu chỉnh lại phần load thả biểu cảm\n- Tối ưu màn hình xem file\n- Tối ưu tin nhắn cho thiết bị mạng kém",
   "theme": 1
 }
