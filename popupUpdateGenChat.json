@@ -1,14 +1,14 @@
 {
   "buildiosGolive": 1,
-  "buildiosUAT": 40,
-  "buildAndroidUAT": 40,
+  "buildiosUAT": 41,
+  "buildAndroidUAT": 41,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/1n1AP1vQNvlOO4zLnn4loyucXXUVO5zMU/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1pH9lXMb4TLpPkLHtLjNtWOtNq1xZt8J9/view?usp=sharing",
   "linkAndroidGolive": "https://play.google.com/store/apps/details?id=com.genchat",
-  "note": "Bản cập nhật mới. Nội dung:\n- Bổ sung tính năng chuyển tiếp các ứng dụng tin nhắn khác\n- Hiệu chỉnh lại phần load thả biểu cảm\n- Tối ưu màn hình xem file\n- Tối ưu tin nhắn cho thiết bị mạng kém",
+  "note": "Bản cập nhật mới. Nội dung:\n- Tối ưu mở tin nhắn qua thông báo đẩy\n- Tối ưu hiển thị hình ảnh trong cuộc trò chuyện\n- Bổ sung trình sửa ảnh trong app\n- Menu đính kèm bổ sung chức năng mới Vẽ tay",
   "theme": 1
 }
