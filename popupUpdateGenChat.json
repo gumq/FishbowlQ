@@ -1,6 +1,6 @@
 {
   "buildiosGolive": 1,
-  "buildiosUAT": 45,
+  "buildiosUAT": 46,
   "buildAndroidUAT": 45,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
@@ -9,6 +9,6 @@
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
   "linkAndroidUAT": "https://drive.google.com/file/d/1DYC-Va08tsOut2BnleWPMdNM31jdL6Z8/view?usp=sharing",
   "linkAndroidGolive": "https://play.google.com/store/apps/details?id=com.genchat",
-  "note": "Bản cập nhật mới. Nội dung:\n- Tối ưu mở tin nhắn qua thông báo đẩy\n- Tối ưu hiển thị hình ảnh trong cuộc trò chuyện\n- Bổ sung trình sửa ảnh trong app\n- Menu đính kèm bổ sung chức năng mới Vẽ tay",
+  "note": "Bản cập nhật mới. Nội dung:\n- Fix thông báo đẩy tin nhắn trên IOS\n- Gửi lịch sử cho thành viên mới tham gia nhóm",
   "theme": 1
 }
