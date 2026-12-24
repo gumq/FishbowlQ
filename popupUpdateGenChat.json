@@ -1,14 +1,14 @@
 {
   "buildiosGolive": 1,
   "buildiosUAT": 46,
-  "buildAndroidUAT": 45,
+  "buildAndroidUAT": 48,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
   "linkTestflightGolive": "https://testflight.apple.com/join/2gxtJkgb",
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
-  "linkAndroidUAT": "https://drive.google.com/file/d/1DYC-Va08tsOut2BnleWPMdNM31jdL6Z8/view?usp=sharing",
+  "linkAndroidUAT": "https://drive.google.com/file/d/1wNAlxRF_iJ3QXOiLwYlL1qafNhuMkbp7/view?usp=sharing",
   "linkAndroidGolive": "https://play.google.com/store/apps/details?id=com.genchat",
-  "note": "Bản cập nhật mới. Nội dung:\n- Fix thông báo đẩy tin nhắn trên IOS\n- Gửi lịch sử cho thành viên mới tham gia nhóm",
+  "note": "Bản cập nhật mới. Nội dung:\n- Tắt thông báo khi thiết bị khác đã xem tin nhắn trên IOS\n- Gửi lịch sử cho thành viên mới tham gia nhóm",
   "theme": 1
 }
