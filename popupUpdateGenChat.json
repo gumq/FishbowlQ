@@ -1,7 +1,7 @@
 {
   "buildiosGolive": 1,
-  "buildiosUAT": 51,
-  "buildAndroidUAT": 51,
+  "buildiosUAT": 52,
+  "buildAndroidUAT": 52,
   "buildAndroidGolive": 1,
   "latestVersion": "1.0.0",
   "forceUpdate": true,
@@ -9,6 +9,6 @@
   "linkTestflightUAT": "https://testflight.apple.com/join/2gxtJkgb",
   "linkAndroidUAT": "https://drive.google.com/file/d/1POQso2CLThsEJtpLP52dgkA-3lZ4Gmrs/view?usp=sharing",
   "linkAndroidGolive": "https://play.google.com/store/apps/details?id=com.genchat",
-  "note": "Bản cập nhật mới. Nội dung:\n- Nâng cấp tìm kiếm tin nhắn ở màn hình danh sách hội thoại\n- Chỉnh sửa gửi tin nhắn cũ trong group cho người mới thêm vào\n- Bổ sung hẹn thông báo nhắc theo tin nhắn",
+  "note": "Bản cập nhật mới. Nội dung:\n- thêm cọ Mosaic / Làm mờ / Che đen trong trình chỉnh sửa ảnh\n- Bổ sung nút đọc QR nhanh trong màn hình xem ảnh\n- Gợi ý đặt nhắc hẹn thông báo cá nhân\n- Chạm đúp thả biểu cảm\n- Sửa lỗi hiển thị "🔒 Tin nhắn mã hóa đầu cuối": tự giải mã ngay khi có mạng, dữ liệu mới\n- Ổn định & tăng tốc thông báo (iOS/Android): tự khôi phục khi lỡ tin",
   "theme": 0
 }
